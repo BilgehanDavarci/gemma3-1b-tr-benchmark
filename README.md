@@ -51,7 +51,14 @@ The GSM8K examples are the first five rows of the `GSM8K-TR` training split, usi
 | `BILGEM-AI/GSM8K-TR` | `test`, examples from `train` | `5d316a31833d36bbece7f4c44088230883835838` |
 | `google/gemma-3-1b-pt` | | `fcf18a2a879aab110ca39f8bffbccd5d49d8eb29` |
 
-The versions of `torch`, `transformers` and `datasets` were not recorded for this run. The notebook now prints them.
+| Library | Version |
+|---|---|
+| `lm-eval` | 0.4.13 |
+| `torch` | 2.14.1+cu130 |
+| `transformers` | 5.24.1 |
+| `datasets` | 5.0.1 |
+
+`lm-eval` is set by the notebook. The other three were read from Colab after the run, not recorded during it.
 
 ## How this compares
 
